@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "A320 LiDAR ND",
+      "hasCanvas": true,
+      "bodyTextLen": 319,
+      "bodyTextHash": "f3d23476802eb3adcd9b7093ee13bd8c1c73dfb3acaab9f77b4862372783b8df",
+      "bodyTextPrefix": "VHHH ILS 25L LiDAR Weather ND Aircraft flies the approach. Weath",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "A320 LiDAR ND",
+      "hasCanvas": true,
+      "bodyTextLen": 319,
+      "bodyTextHash": "f3d23476802eb3adcd9b7093ee13bd8c1c73dfb3acaab9f77b4862372783b8df",
+      "bodyTextPrefix": "VHHH ILS 25L LiDAR Weather ND Aircraft flies the approach. Weath",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

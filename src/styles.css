@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-nd-bg: #010203;
+  --color-nd-panel: #0a0e12;
+  --color-nd-green: #00e86a;
+  --color-nd-cyan: #3cf0ff;
+  --color-nd-magenta: #ff2bd6;
+  --color-nd-yellow: #ffe14a;
+  --color-nd-red: #ff3b3b;
+  --color-nd-muted: #8aa0a8;
+  --color-nd-line: #d8e0e4;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    background: var(--color-nd-bg);
+    color: var(--color-nd-green);
+  }
+}
